@@ -27,7 +27,7 @@ First of all, please make sure you have the following up and running:
 2. Change into the "gettingStarted-FatFree" directory and execute `composer require bcosca/fatfree`
 3. Execute `composer update`
 4. Check if your apache root dir is set correctly and therefore see `sudo nano /etc/apache2/conf` _(If you had to make any changes, you have to restart apache with `sudo service apache2 restart`)_
-5. Check if the rewrite.load apache mod is enabled. Execute `cd /etc/apache2/mods-enabled && ll` and check for the symLink "rewrite.load" _(If it's not activated, you have to enable it and restart apache afterwards!)_
+5. Check if the rewrite.load apache mod is enabled. Execute `ll /etc/apache2/mods-enabled/ | grep 'rewrite.load` _(If it's not appearing it's not enabled; you have to enable it with `sudo a2enmod rewrite` and restart apache afterwards!)_
 6. Execute `sudo chmod -R 777 /path/to/your/project/dir/of/gettingStarted-FatFree/`
 7. Create a database/schema with the exact name "gettingStartet" and the default collation "utf8_general_ci"
 8. Create a database user with the exact name "gSAdmin" and the exact password "1gettingstarted!"
@@ -82,5 +82,21 @@ INSERT INTO `gettingStarted`.`users` (`username`, `password`) VALUES ('user', '$
 ## Availability
 
 Open your preferred browser and go to [http://localhost/gettingStarted-FatFree/](http://localhost/gettingStarted-FatFree/)
+
+# Contributing
+
+If anyone wants to help improving this tutorial-project - I'd appreciate it.
+
+I will create some guidelines for making workflows clear and simple.
+
+Every advise is welcome.
+
+Example:
+
+| topic                |                                                                    |
+| -------------------- | ------------------------------------------------------------------ |
+| opening Issues       | naming convention: title has to begin with gsFF-000 - where the 000 stand for the ticket number |
+| creating pull request | must contain "fixes gsFF-XXX" at the end! |
+
 
 -----
