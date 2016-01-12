@@ -1,12 +1,13 @@
 # Welcome to the "gettingStarted-FatFree"-Project!
 
------
 
 The project is meant to be tutorial-like.
+
 You can **either** read the "README.md" for creating this project on your own from scratch.
+
 **Or** you can read the "How to deploy"-chapter below and get to know how you can run this project locally.
 
------
+----
 
 # How to deploy
 
