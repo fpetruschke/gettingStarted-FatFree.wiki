@@ -23,7 +23,7 @@ First of all, please make sure you have the following up and running:
 
 ## Deploying steps
 
-1. Execute `git clone ssh URL` in your terminal
+1. Execute `git clone ssh https://github.com/fpetruschke/gettingStarted-FatFree.git` in your terminal
 2. Change into the "gettingStarted-FatFree" directory and execute `composer require bcosca/fatfree`
 3. Execute `composer update`
 4. Check if your apache root dir is set correctly and therefore see `sudo nano /etc/apache2/conf` _(If you had to make any changes, you have to restart apache with `sudo service apache2 restart`)_
