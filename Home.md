@@ -26,7 +26,7 @@ First of all, please make sure you have the following up and running:
 1. Execute `git clone git@github.com:fpetruschke/gettingStarted-FatFree.git` in your terminal
 2. Change into the "gettingStarted-FatFree" directory and execute `composer require bcosca/fatfree`
 3. Execute `composer update`
-4. Check if your apache root dir is set correctly and therefore see `sudo nano /etc/apache2/conf` _(If you had to make any changes, you have to restart apache with `sudo service apache2 restart`)_
+4. Check if your apache root dir is set correctly and therefore see `sudo nano /etc/apache2/apache2.conf` _(If you had to make any changes, you have to restart apache with `sudo service apache2 restart`)_
 5. Check if the rewrite.load apache mod is enabled. Execute `ll /etc/apache2/mods-enabled/ | grep 'rewrite.load` _(If it's not appearing it's not enabled; you have to enable it with `sudo a2enmod rewrite` and restart apache afterwards!)_
 6. Execute `sudo chmod -R 777 /path/to/your/project/dir/of/gettingStarted-FatFree/`
 7. Create a database/schema with the exact name "gettingStartet" and the default collation "utf8_general_ci"
